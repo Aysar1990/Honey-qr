@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عسل النخبة - رسالة خاصة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: linear-gradient(135deg, #FFF8E1 0%, #FFE082 50%, #FFC107 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #F57C00 0%, #FF9800 100%);
+            padding: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            right: 0;
+            height: 40px;
+            background: white;
+            border-radius: 50% 50% 0 0;
+        }
+
+        .logo {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .brand {
+            color: white;
+            font-size: 28px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .content {
+            padding: 30px;
+            padding-top: 20px;
+        }
+
+        .greeting {
+            font-size: 24px;
+            color: #E65100;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .message {
+            font-size: 16px;
+            line-height: 2;
+            color: #5D4037;
+            text-align: justify;
+        }
+
+        .message .highlight {
+            color: #E65100;
+            font-weight: 700;
+        }
+
+        .emoji-row {
+            text-align: center;
+            font-size: 32px;
+            margin: 25px 0;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .signature {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px dashed #FFE082;
+            text-align: center;
+        }
+
+        .signature-text {
+            color: #8D6E63;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .signature-brand {
+            color: #F57C00;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .footer {
+            background: #FFF8E1;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: #F57C00;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .social-icon:hover {
+            transform: scale(1.1);
+            background: #E65100;
+        }
+
+        .contact {
+            color: #8D6E63;
+            font-size: 14px;
+        }
+
+        .honeycomb {
+            position: fixed;
+            opacity: 0.1;
+            font-size: 100px;
+            z-index: -1;
+        }
+
+        .honeycomb-1 { top: 10%; left: 5%; }
+        .honeycomb-2 { top: 60%; right: 5%; }
+        .honeycomb-3 { bottom: 10%; left: 15%; }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .card {
+                box-shadow: none;
+            }
+            .footer {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="honeycomb honeycomb-1">🍯</div>
+    <div class="honeycomb honeycomb-2">🐝</div>
+    <div class="honeycomb honeycomb-3">🌿</div>
+
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="logo">🍯</div>
+                <div class="brand">عسل النخبة</div>
+            </div>
+
+            <div class="content">
+                <div class="greeting" id="greeting">
+                    مرحباً يا ضيفنا الكريم! ❤️
+                </div>
+
+                <div class="message" id="message">
+                    <!-- سيتم ملؤها بواسطة JavaScript -->
+                </div>
+
+                <div class="emoji-row">
+                    🌿 🍯 🐝
+                </div>
+
+                <div class="signature">
+                    <div class="signature-text">مع خالص المحبة والتقدير</div>
+                    <div class="signature-brand">فريق عسل النخبة 🍯</div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="social-icons">
+                    <a href="https://wa.me/962791234567" class="social-icon" title="واتساب">📱</a>
+                    <a href="https://instagram.com/nokhbah_honey" class="social-icon" title="انستغرام">📸</a>
+                    <a href="https://facebook.com/nokhbahhoney" class="social-icon" title="فيسبوك">👍</a>
+                </div>
+                <div class="contact">
+                    للطلب والاستفسار: 079-123-4567
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function getUrlParams() {
+            const params = new URLSearchParams(window.location.search);
+            return {
+                name: decodeURIComponent(params.get('n') || params.get('name') || 'ضيفنا الكريم'),
+                address: decodeURIComponent(params.get('a') || params.get('address') || 'عنوانك')
+            };
+        }
+
+        function generateMessage(data) {
+            const name = data.name;
+            const address = data.address;
+
+            return `
+                <p>شكرًا من القلب لأنّك اخترتنا! ❤️</p>
+                <br>
+                <p>
+                    وصلنا طلبك إلى <span class="highlight">${address}</span> بنجاح، 
+                    واسمك يا <span class="highlight">${name}</span> مميز عندنا جدًا. 
+                    كل قطرة من هذا العسل تعبّر عن احترامنا لك وحرصنا إنك تستلم منتج ممتاز وجودته عالية.
+                </p>
+                <br>
+                <p>
+                    يا <span class="highlight">${name}</span>، نحن قمنا بجمع هذا العسل بكامل العناية من خيرات الطبيعة، 
+                    وحرصنا إنّه يوصل لك في أفضل حالة، لأنك مهم جدًا بالنسبة لنا. 
+                    نؤمن إنّ <span class="highlight">${address}</span> تستاهل الأفضل، 
+                    وانت يا <span class="highlight">${name}</span> تستاهل التفاني والأمانة في تقديم المنتج.
+                </p>
+                <br>
+                <p>
+                    <strong>شكرًا لك لأنك جزء من عائلتنا!</strong> 🌿🍯
+                </p>
+                <br>
+                <p>
+                    إذا احتجت أي شي، إحنا موجودين لك دائماً.
+                </p>
+            `;
+        }
+
+        function initPage() {
+            const data = getUrlParams();
+            
+            const greetingEl = document.getElementById('greeting');
+            greetingEl.innerHTML = `مرحباً يا <span class="highlight">${data.name}</span>! ❤️`;
+            
+            const messageEl = document.getElementById('message');
+            messageEl.innerHTML = generateMessage(data);
+            
+            document.title = `عسل النخبة - رسالة خاصة لـ ${data.name}`;
+        }
+
+        window.onload = initPage;
+    </script>
+</body>
+</html>
